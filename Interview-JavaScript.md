@@ -168,29 +168,28 @@
 
     ### For example:
 
-        Highest floor an egg won't break from
+        ### Highest floor an egg won't break from
     13
 
-    Floors we drop first egg from
+    ### Floors we drop first egg from
     14
 
-    Floors we drop second egg from
+    ### Floors we drop second egg from
     1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
 
-    Total number of drops
+    ### Total number of drops
     14
-        Highest floor an egg won't break from
+        ### Highest floor an egg won't break from
     98
 
-    Floors we drop first egg from
+    ### Floors we drop first egg from
     14, 27, 39, 50, 60, 69, 77, 84, 90, 95, 99
 
-    Floors we drop second egg from
+    ### Floors we drop second egg from
     96, 97, 98
 
-    Total number of drops
+    ### Total number of drops
     14
-
 
 
 ### Find the unique value from the arrays
