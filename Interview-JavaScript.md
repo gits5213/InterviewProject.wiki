@@ -149,7 +149,7 @@
     our worst case drops constant, we decrease the number of floors we skip by one each time we 
     drop the first egg.
 
-  ###  ##  When we're choosing how many floors to skip the first time we drop the first egg, we know:
+  ###  When we're choosing how many floors to skip the first time we drop the first egg, we know:
 
 1. We want to skip as few floors as possible, so if the first egg breaks right away we don't have a lot of floors to drop our second egg from.
      
