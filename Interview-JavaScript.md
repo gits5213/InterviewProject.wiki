@@ -168,7 +168,7 @@
 
     ### For example:
 
-        ### Highest floor an egg won't break from
+    ### Highest floor an egg won't break from
     13
 
     ### Floors we drop first egg from
@@ -179,7 +179,8 @@
 
     ### Total number of drops
     14
-        ### Highest floor an egg won't break from
+
+    ### Highest floor an egg won't break from
     98
 
     ### Floors we drop first egg from
