@@ -1,5 +1,12 @@
 ## .......Welcome to Identity Access Management-101!!!
 
+### Summery & Exam Tips 
+# Identity Access Management Consists Of The Followings: 
+1. Users > End Users. They belongs in different groups 
+1. Groups > We can create and assign different group
+1. Roles > Create for others AWS services i.e. S3, EC2
+1. Policies > Permission is go through with the Policies [Policies Generator](https://awspolicygen.s3.amazonaws.com/policygen.html)
+
 * IAM is a universal. it does not apply to regions at this time
 * The "root account" is simply the account created when first setup your AWS account. It has complete Admin access. 
 * New Users have NO permissions when first created.
@@ -10,3 +17,15 @@
 * You can create and customize your own password rotation policies. 
 
 --------Create A Billing Alarm-LAB
+ITC (Account Name) > My Account > Dashboard > all the way down 
+OR
+Services > CloudWatch > Billing > Create Alarm
+
+
+
+
+
+
+
+
+
