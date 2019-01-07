@@ -1,7 +1,7 @@
-## .......Welcome to Identity Access Management-101!!!
+# Welcome to Identity Access Management-101!!!
 
-### Summery & Exam Tips 
-# Identity Access Management Consists Of The Followings: 
+## Summery & Exam Tips 
+### Identity Access Management Consists Of The Followings: 
 1. Users > End Users. They belongs in different groups 
 1. Groups > We can create and assign different group
 1. Roles > Create for others AWS services i.e. S3, EC2
@@ -17,10 +17,9 @@
 * You can create and customize your own password rotation policies. 
 
 --------Create A Billing Alarm-LAB
-ITC (Account Name) > My Account > Dashboard > all the way down 
+* ITC (Account Name) > My Account > Dashboard > all the way down 
 OR
-Services > CloudWatch > Billing > Create Alarm
-
+* Services > CloudWatch > Billing > Create Alarm
 
 
 
