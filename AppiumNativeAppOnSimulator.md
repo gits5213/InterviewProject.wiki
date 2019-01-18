@@ -6,6 +6,7 @@ _1- Right click on your project > Run as > Run Configuration_
 _2- Select Environment_
 _3- Update your project PATH to be like this: `/bin:/usr/bin:/sbin:/usr/sbin:/usr/local/bin`_
 
+## Create a Project > Package >Test Class
 
 `package com.sensitec.stm.testCases;`
 `import java.io.File;`
