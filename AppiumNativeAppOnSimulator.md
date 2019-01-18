@@ -4,7 +4,7 @@ _An unknown server-side error occurred while processing the command. Original er
 ### Solution
 _1- Right click on your project > Run as > Run Configuration_
 _2- Select Environment_
-_3- Update your project PATH to be like this: /bin:/usr/bin:/sbin:/usr/sbin:/usr/local/bin_
+_3- Update your project PATH to be like this: `/bin:/usr/bin:/sbin:/usr/sbin:/usr/local/bin`_
 
 
 `package com.sensitec.stm.testCases;`
