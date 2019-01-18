@@ -1,7 +1,7 @@
-### Problem
+### Problem-1
 _An unknown server-side error occurred while processing the command. Original error: Unable to launch WebDriverAgent because of xcodebuild failure: “Carthage binary is not found. Install using `brew install carthage` if it is not installed and make sure the root folder, where carthage binary is installed, is present in PATH environment variable. The current PATH value: ‘/usr/bin:/bin:/usr/sbin:/sbin’“._
 
-### Solution
+### Solution-1
 _1- Right click on your project > Run as > Run Configuration_
 _2- Select Environment_
 _3- Update your project PATH to be like this: `/bin:/usr/bin:/sbin:/usr/sbin:/usr/local/bin`_
