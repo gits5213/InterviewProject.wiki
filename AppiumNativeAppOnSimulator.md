@@ -7,29 +7,24 @@ _2- Select Environment_
 _3- Update your project PATH to be like this: /bin:/usr/bin:/sbin:/usr/sbin:/usr/local/bin_
 
 
-package com.sensitec.stm.testCases;
-
-import java.io.File;
-import java.net.MalformedURLException;
-import java.net.URL;
-import java.util.concurrent.TimeUnit;
-import org.openqa.selenium.By;
-import org.openqa.selenium.remote.DesiredCapabilities;
-import io.appium.java_client.ios.IOSDriver;
-import io.appium.java_client.remote.MobileCapabilityType;
-import io.appium.java_client.service.local.AppiumDriverLocalService;
-import io.appium.java_client.service.local.AppiumServiceBuilder;
-import io.appium.java_client.service.local.flags.GeneralServerFlag;
+`package com.sensitec.stm.testCases;`
+`import java.io.File;`
+`import java.net.MalformedURLException;`
+`import java.net.URL;`
+`import java.util.concurrent.TimeUnit;`
+`import org.openqa.selenium.By;`
+`import org.openqa.selenium.remote.DesiredCapabilities;`
+`import io.appium.java_client.ios.IOSDriver;`
+`import io.appium.java_client.remote.MobileCapabilityType;`
+`import io.appium.java_client.service.local.AppiumDriverLocalService;`
+`import io.appium.java_client.service.local.AppiumServiceBuilder;`
+`import io.appium.java_client.service.local.flags.GeneralServerFlag;`
 
 
 `public class IOSNativeOnSimulator {`
-	
 	`public static IOSDriver wd;`
 	`public static AppiumDriverLocalService service;`
-	
-
 	`public static void main(String[] args) throws MalformedURLException {`
-		
 		
 		`//Server Running Programitically `
 		`service = AppiumDriverLocalService.buildService(`
@@ -42,7 +37,6 @@ import io.appium.java_client.service.local.flags.GeneralServerFlag;
 		`//File appDir = new File(System.getProperty("user.dir"), "/apps/");`
 		`//File app = new File(appDir, "UICatalog.app");`
 			
-		
 		`DesiredCapabilities cap = new DesiredCapabilities();`
 		`cap.setCapability(MobileCapabilityType.BROWSER_NAME, "");`
 		`cap.setCapability(MobileCapabilityType.PLATFORM_VERSION, "12.1");`
@@ -64,7 +58,6 @@ import io.appium.java_client.service.local.flags.GeneralServerFlag;
 		`wd.manage().timeouts().implicitlyWait(60, TimeUnit.SECONDS);`
 		
 `wd.findElement(By.xpath("//UIAApplication[1]/UIAWindow[1]/UIATableView[1]/UIATableCell[1]/UIAStaticText[1]")).click();`
-
 		`wd.quit();`
 		`service.stop();`
 	`}`
