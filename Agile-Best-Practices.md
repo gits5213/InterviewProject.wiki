@@ -1,38 +1,38 @@
 # Welcome to Agile Best Practices!!
 
 ### Lean - Agile For Teams Training
-* SDM Transformation Vision
+* **SDM Transformation Vision**
    1. People
    1. Process
    1. Technology
    1. Productivity
    1. Environment
  
-* Leadership Objectives 
+* **Leadership Objectives **
    1. Gols
    1. Values
    1. Outcomes
-* Introduction
+* **Introduction**
    1. Name & Roles
    1. Time with company
    1. How much experience you have with Agile?
 
 Overview 
 During the next two ays, we will cover these topics 
-* Day One
-   * Introduction
+* **Day One**
+   * **Introduction**
       1. Familiarity with Agile
       1. Team working agreement
       1. A journey of Learning
 
-   * Why Lean - Agile Adoption?
+   * **Why Lean - Agile Adoption?**
      * We thought we'd be developing like this
      * But sometimes it feels like this
      * And our retrospectives read like this
      * Why Do Our Retrospectives Products These Outcomes?
      * Design a System Organized for the Flow Of Value
      * Many Features are Never Used by a Majority of Users
-     * Six Reasons Why Organization Use Agile
+     * **Six Reasons Why Organization Use Agile**
         1. Faster Time to Market
         1. Ability to Manage Change Priority
         1. Alignment with Business and with IT
@@ -45,7 +45,7 @@ During the next two ays, we will cover these topics
      * Further Complicating these challenges is a rapidly evolving competitive landscape
      * We have seen real business benefits in the areas where we have already adopted the Lean/Agile Methodology
      * Agile vs Waterfall 
-     * Agile Value Proposition
+     * **Agile Value Proposition**
         1. Visibility
         1. Adaptability
         1. Value
