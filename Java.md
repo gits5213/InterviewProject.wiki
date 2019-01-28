@@ -13,22 +13,23 @@ Java programs are frequently asked in the interview. These programs can be asked
 * Doubly Linked List Programs
 * Tree Programs
 
-
+## Java
 * [Java Keywords](https://www.javatpoint.com/java-keywords)
 * [Java Interview Programs](https://www.javatpoint.com/java-programs)
 
-* Fibonacci series 
-* Prime number
-* Palindrome number
-* Factorial number
-* Armstrong number
-* Bubble Sort
-* Selection Sort
-* Insertion Sort
-* Find 3rd Largest Number in an Array
-* Find 2nd Largest Number in an Array
-* Find Largest Number in an Array
-* Find 2nd Smallest Number in an Array
-* Find Smallest Number in an Array
-* Remove Duplicate Element in an Array
-* Print Odd and Even Number from an Array
+## Interveiw Questions 
+1. Fibonacci series 
+1. Prime number
+1. Palindrome number
+1. Factorial number
+1. Armstrong number
+1. Bubble Sort
+1. Selection Sort
+1. Insertion Sort
+1. Find 3rd Largest Number in an Array
+1. Find 2nd Largest Number in an Array
+1. Find Largest Number in an Array
+1. Find 2nd Smallest Number in an Array
+1. Find Smallest Number in an Array
+1. Remove Duplicate Element in an Array
+1. Print Odd and Even Number from an Array
