@@ -1,18 +1,18 @@
 # Welcome to Agile Best Practices!!
 
 ### Lean - Agile For Teams Training
-* **SDM Transformation Vision**
+**SDM Transformation Vision**
    1. People
    1. Process
    1. Technology
    1. Productivity
    1. Environment
  
-* **Leadership Objectives **
+**Leadership Objectives **
    1. Gols
    1. Values
    1. Outcomes
-* **Introduction**
+**Introduction**
    1. Name & Roles
    1. Time with company
    1. How much experience you have with Agile?
@@ -20,7 +20,7 @@
 Overview 
 During the next two ays, we will cover these topics 
 ## Day One
-   * **Introduction**
+   **Introduction**
       1. Familiarity with Agile
       1. Team working agreement
       1. A journey of Learning
@@ -77,6 +77,7 @@ During the next two ays, we will cover these topics
 * What is Lean?
 * The Agile Manifesto
 * Agile Manifesto - Snowbird Ski Resort Utah
+
 ## Agile Manifesto Values - What do they mean?
    1. Individuals and interactions over Process and tools
    1.  Working software over Comprehensive documentation
@@ -84,20 +85,20 @@ During the next two ays, we will cover these topics
    1.  Responding to Change over Following a plan
 * Agile Principle 
 
-## *** Lean-Agile Frameworks: Extreme Programming (XP)**
+## Lean-Agile Frameworks: Extreme Programming (XP)
 **Extreme Programming Methodology**
     1. Definition 
     1. Use cases 
 
 
-## *** Lean-Agile Frameworks: Kanban & Lean Flow **
+## Lean-Agile Frameworks: Kanban & Lean Flow 
 **The Kanban Methodology**
     1. Definition 
     1. Use cases 
 * Kanban Principale 
 * Kanban
 
-## *** Lean-Agile Frameworks: Scrum **
+## Lean-Agile Frameworks: Scrum 
 **The Scrum Methodology**
     1. Definition 
     1. Use cases 
