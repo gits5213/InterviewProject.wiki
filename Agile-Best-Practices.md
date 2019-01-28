@@ -19,7 +19,7 @@
 
 Overview 
 During the next two ays, we will cover these topics 
-* **Day One**
+## Day One
    * **Introduction**
       1. Familiarity with Agile
       1. Team working agreement
@@ -35,46 +35,49 @@ During the next two ays, we will cover these topics
   * Backlog Artifacts
   * Product Backlog
 
-Day Two 
+## Day Two 
   * Story Estimation & Planning locker
   * Scrum Ceremonies
   * Metrics
 
 
 
-  * Agile at scale 
+## Agile at scale 
      * We thought we'd be developing like this
      * But sometimes it feels like this
      * And our retrospectives read like this
      * Why Do Our Retrospectives Products These Outcomes?
      * Design a System Organized for the Flow Of Value
      * Many Features are Never Used by a Majority of Users
-     * **Six Reasons Why Organization Use Agile**
+
+## Six Reasons Why Organization Use Agile
         1. Faster Time to Market
         1. Ability to Manage Change Priority
         1. Alignment with Business and with IT
         1. Enhance Software Quality
         1. Early Return on Investment
         1. Early Risk Reduction 
+
      * Industry Survey of Actual Improvements from implementing Agile 
      * Establish a Sense of Urgency
      * Where is the threat coming from?
      * Further Complicating these challenges is a rapidly evolving competitive landscape
      * We have seen real business benefits in the areas where we have already adopted the Lean/Agile Methodology
      * Agile vs Waterfall 
-     * **Agile Value Proposition**
+
+   ## Agile Value Proposition
         1. Visibility
         1. Adaptability
         1. Value
         1. Risk
      * Delivery Paradigm Shift
 
-### Introduction to Lean - Agile 
+## Introduction to Lean - Agile 
 * Agile is a Culture 
 * What is Lean?
 * The Agile Manifesto
 * Agile Manifesto - Snowbird Ski Resort Utah
-* Agile Manifesto Values - What do they mean?
+## Agile Manifesto Values - What do they mean?
    1. Individuals and interactions over Process and tools
    1.  Working software over Comprehensive documentation
    1.  Customer Collaboration over Contract negotiations
