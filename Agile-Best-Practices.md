@@ -1,7 +1,13 @@
 # Welcome to Agile Best Practices!!
 
 ### Lean - Agile For Teams Training
-* SDM Transformation Vision 
+* SDM Transformation Vision
+1. People
+1. Process
+1. Technology
+1. Productivity
+1. Environment
+ 
 * Leadership Objectives 
 * Introduction
 
