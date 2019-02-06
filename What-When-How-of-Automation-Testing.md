@@ -2,9 +2,10 @@
 
 ### What is Automation Testing?
 
-It is a process in which automation tools run the tests suite, predefined actions on a software application, reporting outcomes, comparative results and generate detailed test reports.
+Thorough testing is crucial to the success of a software product. If your software doesn’t work properly, chances are strong that most people won’t buy or use it…at least not for long. But testing to find defects – or bugs – is time-consuming, expensive, often repetitive, and subject to human error. Automated testing, in which Quality Assurance teams use Tools/API’s to run detailed, repetitive, and data-intensive tests automatically, helps teams improve software quality and make the most of their always-limited testing resources. 
 
-Test Automation demands investments of money and resources, development life-cycles, repetitive execution. But when we actually start the automation we need to define the right-time for automation, scope of automation and right-tool for automation. If this exercise is not done well, then it can be very expensive.
+Test Automation tools such as Selenium (API’s) help teams test faster, allows them to test substantially more code, improves test accuracy, and frees up QA engineers so they can focus on tests that require manual attention and their unique human skills.
+
 
 ### When to Start Test Automation?
 1. To Optimize the Speed & Efficiency
