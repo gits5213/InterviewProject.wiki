@@ -17,12 +17,17 @@ Test Automation tools such as Selenium (API’s) help teams test faster, allows
 1. When you need to run Regression/Sanity/Smoke Test Suite
 1. Generation of Detailed Reports
 
-### Scope of Automation Testing
-1. Is the application stable enough to automate in stable environment?
-1. Common functionality through out the application
-1. When large amount of data is used as Test Inputs & Condition 
-1. Business critical functions (Complex Test Cases)
-1. Testing that needs to be repeated often (Re-testing/Regression Testing)
+### (What to) Scope of Automation Testing
+1. Design of Framework
+1. What to cover in Automation and what not
+1. Following scripting standards
+1. Create Generic functions for Common Steps
+1. Execution of test cases independently
+1. Create Good, Quality Test data
+1. Schedule and Time line of Deliverables for automation testing
+1. Make flexibility in scripts & code
+1. Test Early and Test Often
+1. Create Automated Tests that are Resistant to Changes in the UI
 
 ### Planning, Design and Development
 In this phase you do planning for Automation, design, create strategy which includes-
