@@ -1,5 +1,10 @@
 # WelCome To Automation Standards!
 
+What language do we select to build Automation suites?
+What is Framework?
+Test Automation Framework
+
+
 ### What is Framework?
 A framework is considered to be a combination of set protocols, rules, standards and guidelines that can be incorporated or followed as a whole so as to leverage the benefits of the scaffolding provided by the Framework.
 
@@ -46,7 +51,10 @@ Configuration File/Constants/ Environment Settings: The file stores the informat
 Generics/ Program logics/ Readers: These are the classes that store the functions which can be commonly used across the entire framework.
 Build tools and Continuous Integration: These are the tools that aids to the capabilities of the framework to generate test reports, email notifications and logging information.
 
-### What language do we select to build Automation suites?
+
+
+
+# What language do we select to build Automation suites?
 
 One must note that, roughly 90% of the concepts once you learn in a specific language are also applicable to entirely different languages. When one is familiar with the core basics (program design, control structures, Object Class, OOPs Concept,Collection, data structures, and basic operation of a programming language), developing similar skills with another language simply boils down to understanding the syntactical nuances.
 
