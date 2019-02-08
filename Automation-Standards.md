@@ -1,4 +1,4 @@
-# WelCome To Automation Standards!
+# Welcome To Automation Standards!
 
 * What is Framework?
 * Test Automation Framework
