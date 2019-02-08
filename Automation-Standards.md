@@ -11,7 +11,7 @@ One must note that, roughly 90% of the concepts once you learn in a specific lan
 
 1. The current language being used by an enterprise for development (Front-end (UI) | Back-end (API's)): If an organization has everyone using Javascript (UI) | Java (API's), then that should be the ideal language to use.
 
-          1. Introducing a new language isn’t easy. Using a language that QA testers are already comfortable with, is     the most convenient choice. It is also much harder to operate Selenium using a new language.
+          Introducing a new language isn’t easy. Using a language that QA testers are already comfortable with, is     the most convenient choice. It is also much harder to operate automation using a new language.
 
 1. Local support for the programming language should also be considered. If local developers are experienced with a particular language, then that language is a better choice for QA teams. In case testers require help with the language, defects, or development tools, it becomes easier to make use of the already available in-house expertise.
 
