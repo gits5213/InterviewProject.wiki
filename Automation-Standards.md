@@ -1,8 +1,8 @@
 # WelCome To Automation Standards!
 
-What language do we select to build Automation suites?
-What is Framework?
-Test Automation Framework
+* What language do we select to build Automation suites?
+* What is Framework?
+* Test Automation Framework
 
 
 ### What is Framework?
